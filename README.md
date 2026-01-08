@@ -11,8 +11,11 @@ This project implements a **Convolutional Neural Network (CNN)** using **PyTorch
 ### Dataset
 The image dataset (`petimages/`) is provided externally by course instructors and is **not included in this repository** due to size constraints.  
 The expected directory structure is:
+
 petimages/
+
 ├── Cat/
+
 └── Dog/
 
 pgsql
